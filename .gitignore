@@ -1,0 +1,36 @@
+# Compiled Source
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Packages
+# a package in Python contains `__init__.py` in it.
+# see http://www.python.org/doc/current/tutorial/modules.html#packages
+*.egg
+*.egg-info
+*.pyc
+*.pyo
+*.whl
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# My temporary files
+.gemini_security/
+tmp/
+GEMINI.md
+ROADMAP.md
